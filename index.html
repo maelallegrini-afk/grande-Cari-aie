@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#234E3C">
+  <meta name="description" content="Guide interactif de balade en famille à la Grande Cariçaie (lac de Neuchâtel) : histoire du marais, nidification des oiseaux, chants, jeux et bons gestes.">
+  <title>La Grande Cariçaie — Guide interactif de la nidification</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Subtle ambient desktop wrapper so the portrait phone page looks crisp on both mobile and laptop -->
+  <div class="phone-shell">
+
+    <!-- Sticky top progress header -->
+    <header class="sticky-bar" id="stickyBar">
+      <div class="sticky-bar-inner">
+        <a href="#top" class="brand-mini" aria-label="Retour en haut">
+          <span class="brand-leaf" aria-hidden="true">🌿</span>
+          <span class="brand-title">Grande Cariçaie</span>
+        </a>
+        <div class="progress-pill" id="progressPill" aria-live="polite">
+          <span class="progress-dot"></span>
+          <span id="challengeCounter">0 / 5 défis</span>
+        </div>
+      </div>
+      <div class="scroll-track" aria-hidden="true">
+        <div class="scroll-fill" id="scrollFill"></div>
+      </div>
+    </header>
+
+    <main id="top" class="app-main">
+
+      <!-- ================= HERO ================= -->
+      <section class="hero">
+        <div class="hero-media">
+          <img src="assets/images/hero.jpg" alt="Passerelle en bois dans les roseaux de la Grande Cariçaie au bord du lac de Neuchâtel avec le Jura à l'horizon" class="hero-img">
+          <div class="hero-badge-row">
+            <span class="hero-badge">📍 Lac de Neuchâtel</span>
+            <span class="hero-badge hero-badge--light">Aire protégée</span>
+          </div>
+        </div>
+        <div class="hero-body">
+          <p class="eyebrow">Carnet de balade en famille</p>
+          <h1>Le berceau secret des oiseaux</h1>
+          <p class="hero-lead">
+            Vous marchez le long du plus grand marais lacustre de Suisse. Découvrez pourquoi le printemps est une période si fragile pour les oiseaux… et relevez <strong>5 petits défis</strong> en famille !
+          </p>
+          <div class="hero-meta">
+            <span>⏱️ 5–10 min</span>
+            <span>👨‍👩‍👧‍👦 Dès 6 ans</span>
+            <span>🔊 Avec son</span>
+          </div>
+          <a href="#section-histoire" class="btn btn-primary btn-block">
+            Commencer l'exploration <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Quick jump chips -->
+      <nav class="chapter-nav" aria-label="Accès rapide aux étapes">
+        <a href="#section-histoire" class="chapter-chip">1. Histoire</a>
+        <a href="#section-nidification" class="chapter-chip">2. Nidification</a>
+        <a href="#section-ordre" class="chapter-chip">3. Les étapes</a>
+        <a href="#section-chants" class="chapter-chip">4. Chants</a>
+        <a href="#section-comportements" class="chapter-chip">5. Bons gestes</a>
+        <a href="#section-tierlist" class="chapter-chip">6. Tier List</a>
+        <a href="#section-bilan" class="chapter-chip">7. Bilan</a>
+      </nav>
+
+      <!-- ================= 1. HISTORIQUE ================= -->
+      <section class="card section" id="section-histoire">
+        <div class="section-header">
+          <span class="section-num">01</span>
+          <div>
+            <p class="section-kicker">Un peu d'histoire</p>
+            <h2>Comment est née la Grande Cariçaie ?</h2>
+          </div>
+        </div>
+
+        <p class="section-intro">
+          Ce paysage semble 100 % sauvage… pourtant, il est né d'un chantier gigantesque au XIX<sup>e</sup> siècle ! Touchez chaque date pour remonter le temps.
+        </p>
+
+        <div class="timeline" id="historyTimeline">
+          <article class="timeline-item is-open">
+            <button type="button" class="timeline-trigger" aria-expanded="true">
+              <span class="timeline-year">Avant 1868</span>
+              <span class="timeline-title">Le Seeland sous les eaux</span>
+              <span class="timeline-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="timeline-content">
+              <p>Autour des lacs de Neuchâtel, Bienne et Morat, les crues étaient fréquentes et inondaient régulièrement les villages et les cultures de la plaine marécageuse du Seeland.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <button type="button" class="timeline-trigger" aria-expanded="false">
+              <span class="timeline-year">1868–1878</span>
+              <span class="timeline-title">La 1<sup>re</sup> Correction des eaux du Jura</span>
+              <span class="timeline-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="timeline-content">
+              <p>Sous l'impulsion de l'ingénieur <strong>Richard La Nicca</strong>, on détourne l'Aar et on creuse des canaux. Le niveau du lac de Neuchâtel baisse de <strong>près de 3 mètres</strong>, mettant à l'air libre une immense bande de rives peu profondes.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <button type="button" class="timeline-trigger" aria-expanded="false">
+              <span class="timeline-year">Fin XIX<sup>e</sup> – XX<sup>e</sup></span>
+              <span class="timeline-title">La nature colonise les nouvelles rives</span>
+              <span class="timeline-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="timeline-content">
+              <p>La flore et la faune des anciens marais du Seeland s'y réfugient. Le nom <strong>« Cariçaie »</strong> vient des <em>Carex</em> (les laîches), ces grandes herbes coupantes qui forment des prairies humides uniques.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <button type="button" class="timeline-trigger" aria-expanded="false">
+              <span class="timeline-year">1982 – aujourd'hui</span>
+              <span class="timeline-title">Un sanctuaire protégé &amp; entretenu</span>
+              <span class="timeline-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="timeline-content">
+              <p>Huit réserves naturelles sont créées sur <strong>40 km de rives</strong> et reconnues d'importance internationale (site <strong>Ramsar</strong>). L'Association de la Grande Cariçaie fauche régulièrement les marais pour empêcher la forêt d'envahir les roselières.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="stats-grid" aria-label="Chiffres clés de la Grande Cariçaie">
+          <div class="stat-box">
+            <span class="stat-value">3 000 ha</span>
+            <span class="stat-label">Plus grand marais lacustre de Suisse</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">~340</span>
+            <span class="stat-label">Espèces d'oiseaux recensées</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">&gt; 8 000</span>
+            <span class="stat-label">Couples nicheurs chaque année</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 2. LA NIDIFICATION ================= -->
+      <section class="card section" id="section-nidification">
+        <div class="section-header">
+          <span class="section-num">02</span>
+          <div>
+            <p class="section-kicker">Au cœur du problème</p>
+            <h2>La nidification : où se cachent les nids ?</h2>
+          </div>
+        </div>
+
+        <p class="section-intro">
+          La Grande Cariçaie est une immense <strong>pouponnière naturelle</strong>. Entre le printemps et l'été, des milliers de nids sont dissimulés à quelques mètres de vos pas — souvent invisibles !
+        </p>
+
+        <!-- Sensitive season strip -->
+        <div class="season-card">
+          <div class="season-head">
+            <span class="season-title">🗓️ Période critique de nidification</span>
+            <span class="season-tag">Mars → Juillet</span>
+          </div>
+          <div class="months-strip" role="img" aria-label="Calendrier de janvier à décembre mettant en évidence la période sensible de mars à juillet">
+            <span>J</span><span>F</span>
+            <span class="is-hot">M</span><span class="is-peak">A</span><span class="is-peak">M</span><span class="is-peak">J</span><span class="is-hot">J</span>
+            <span>A</span><span>S</span><span>O</span><span>N</span><span>D</span>
+          </div>
+          <p class="season-note">
+            <strong>Pourquoi ne pas déranger ?</strong> Si un promeneur ou un chien s'approche trop, le parent s'envole : les œufs se refroidissent vite et les oisillons deviennent des proies faciles pour les corneilles ou les renards.
+          </p>
+        </div>
+
+        <!-- Interactive habitat switcher -->
+        <h3 class="sub-heading">Explorez les 4 cachettes préférées des oiseaux</h3>
+        <div class="habitat-tabs" role="tablist" aria-label="Milieux de nidification">
+          <button type="button" class="habitat-tab is-active" role="tab" aria-selected="true" data-habitat="roseliere">
+            <span aria-hidden="true">🌾</span> Roselières
+          </button>
+          <button type="button" class="habitat-tab" role="tab" aria-selected="false" data-habitat="eau">
+            <span aria-hidden="true">🌊</span> Sur l'eau
+          </button>
+          <button type="button" class="habitat-tab" role="tab" aria-selected="false" data-habitat="greves">
+            <span aria-hidden="true">🪨</span> Grèves &amp; sol
+          </button>
+          <button type="button" class="habitat-tab" role="tab" aria-selected="false" data-habitat="foret">
+            <span aria-hidden="true">🌳</span> Forêts &amp; berges
+          </button>
+        </div>
+
+        <div class="habitat-panel" id="habitatPanel" role="tabpanel" aria-live="polite">
+          <!-- Populated by app.js -->
+        </div>
+      </section>
+
+      <!-- ================= 3. ACTIVITÉ : ORDRE DE NIDIFICATION ================= -->
+      <section class="card section" id="section-ordre">
+        <div class="section-header">
+          <span class="section-num">03</span>
+          <div>
+            <p class="section-kicker">Défi n° 1 • Chronologie</p>
+            <h2>Remettez la nidification dans le bon ordre !</h2>
+          </div>
+          <span class="status-badge" id="badge-order">À faire</span>
+        </div>
+
+        <p class="section-intro">
+          Ces 5 étapes de la vie d'une famille d'oiseaux ont été mélangées. Utilisez les flèches <strong>↑ / ↓</strong> (ou touchez deux cartes pour les échanger) afin de les classer de la <strong>1<sup>re</sup></strong> à la <strong>5<sup>e</sup></strong> étape.
+        </p>
+
+        <div class="order-list" id="orderList" aria-label="Étapes de la nidification à ordonner">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn btn-primary" id="checkOrderBtn">Vérifier mon ordre</button>
+          <button type="button" class="btn btn-ghost" id="shuffleOrderBtn" title="Mélanger à nouveau">↻ Mélanger</button>
+        </div>
+
+        <div class="feedback-box" id="orderFeedback" hidden aria-live="polite"></div>
+      </section>
+
+      <!-- ================= 4. ACTIVITÉ : CHANTS D'OISEAUX ================= -->
+      <section class="card section" id="section-chants">
+        <div class="section-header">
+          <span class="section-num">04</span>
+          <div>
+            <p class="section-kicker">Défi n° 2 • Oreilles grandes ouvertes</p>
+            <h2>Quel oiseau chante dans les roseaux ?</h2>
+          </div>
+          <span class="status-badge" id="badge-songs">À faire</span>
+        </div>
+
+        <p class="section-intro">
+          <strong>Mode d'emploi :</strong> écoutez un chant (A, B ou C), touchez-le pour le sélectionner, puis touchez l'image de l'oiseau correspondant !
+        </p>
+
+        <div class="sound-bank" id="soundBank">
+          <!-- 3 audio players rendered by app.js -->
+        </div>
+
+        <div class="selection-banner" id="songSelectionHint" aria-live="polite">
+          👆 Touchez <strong>Chant A</strong>, <strong>B</strong> ou <strong>C</strong>, puis choisissez son oiseau ci-dessous.
+        </div>
+
+        <div class="bird-match-grid" id="birdMatchGrid">
+          <!-- 3 illustrated bird cards rendered by app.js -->
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn btn-primary" id="checkSongsBtn">Vérifier mes réponses</button>
+          <button type="button" class="btn btn-ghost" id="resetSongsBtn">Effacer</button>
+        </div>
+
+        <div class="feedback-box" id="songsFeedback" hidden aria-live="polite"></div>
+      </section>
+
+      <!-- ================= 5. COMPORTEMENTS À ADOPTER ================= -->
+      <section class="card section" id="section-comportements">
+        <div class="section-header">
+          <span class="section-num">05</span>
+          <div>
+            <p class="section-kicker">Défi n° 3 • En balade</p>
+            <h2>Les bons réflexes à adopter</h2>
+          </div>
+          <span class="status-badge" id="badge-quiz">0 / 4</span>
+        </div>
+
+        <p class="section-intro">
+          Sur les sentiers du lac, nos petits gestes font toute la différence pour les couvées. Testez vos réflexes face à <strong>4 situations réelles</strong> !
+        </p>
+
+        <div class="quiz-stack" id="behaviorQuiz">
+          <!-- 4 interactive scenarios rendered by app.js -->
+        </div>
+
+        <details class="golden-rules">
+          <summary>📌 Mémo : les 5 règles d'or de la Grande Cariçaie</summary>
+          <ul>
+            <li><strong>Restez sur les sentiers</strong> et passerelles balisés : un nid peut être caché à 30 cm du bord.</li>
+            <li><strong>Tenez les chiens en laisse</strong> toute l'année, même s'ils sont très obéissants.</li>
+            <li><strong>Observez à distance</strong> (jumelles conseillées) et n'utilisez jamais de drone dans la réserve.</li>
+            <li><strong>Ne nourrissez pas les oiseaux</strong> : le pain nuit à leur santé et pollue l'eau.</li>
+            <li><strong>Remportez tous vos déchets</strong> et gardez une voix douce près des roselières.</li>
+          </ul>
+        </details>
+      </section>
+
+      <!-- ================= 6. TIER LIST RARETÉS ================= -->
+      <section class="card section" id="section-tierlist">
+        <div class="section-header">
+          <span class="section-num">06</span>
+          <div>
+            <p class="section-kicker">Défi n° 4 • Rareté en Suisse</p>
+            <h2>La « Tier List » de la nidification</h2>
+          </div>
+          <span class="status-badge" id="badge-tier">À faire</span>
+        </div>
+
+        <p class="section-intro">
+          Classez ces 3 oiseaux du <strong>plus rare et vulnérable</strong> (Rang S) au <strong>plus commun</strong> (Rang B) comme nicheurs en Suisse ! Touchez un oiseau, puis touchez le rang où vous souhaitez le placer.
+        </p>
+
+        <!-- Tier rows -->
+        <div class="tier-board" id="tierBoard">
+          <div class="tier-row" data-tier="S">
+            <div class="tier-label tier-s">
+              <span class="tier-letter">S</span>
+              <span class="tier-sub">Très rare</span>
+            </div>
+            <button type="button" class="tier-slot" data-tier-slot="S" aria-label="Placer dans le rang S Très rare">
+              <span class="slot-placeholder">Touchez pour placer ici</span>
+            </button>
+          </div>
+
+          <div class="tier-row" data-tier="A">
+            <div class="tier-label tier-a">
+              <span class="tier-letter">A</span>
+              <span class="tier-sub">Peu commun</span>
+            </div>
+            <button type="button" class="tier-slot" data-tier-slot="A" aria-label="Placer dans le rang A Peu commun">
+              <span class="slot-placeholder">Touchez pour placer ici</span>
+            </button>
+          </div>
+
+          <div class="tier-row" data-tier="B">
+            <div class="tier-label tier-b">
+              <span class="tier-letter">B</span>
+              <span class="tier-sub">Commun</span>
+            </div>
+            <button type="button" class="tier-slot" data-tier-slot="B" aria-label="Placer dans le rang B Commun">
+              <span class="slot-placeholder">Touchez pour placer ici</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Unplaced birds tray -->
+        <div class="tier-tray" id="tierTray" aria-label="Oiseaux à classer">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn btn-primary" id="checkTierBtn">Vérifier ma Tier List</button>
+          <button type="button" class="btn btn-ghost" id="resetTierBtn">Réinitialiser</button>
+        </div>
+
+        <div class="feedback-box" id="tierFeedback" hidden aria-live="polite"></div>
+
+        <!-- Revealed Swiss facts (Vogelwarte Sempach) -->
+        <div class="tier-facts" id="tierFacts" hidden></div>
+      </section>
+
+      <!-- ================= 7. BILAN DE FIN DE BALADE ================= -->
+      <section class="card section section--bilan" id="section-bilan">
+        <div class="section-header">
+          <span class="section-num">07</span>
+          <div>
+            <p class="section-kicker">Défi n° 5 • Fin de balade</p>
+            <h2>Votre Bilan &amp; Diplôme d'Explorateur</h2>
+          </div>
+          <span class="status-badge" id="badge-bilan">En cours</span>
+        </div>
+
+        <p class="section-intro">
+          La promenade touche à sa fin ! Cochez ce que vous avez observé aujourd'hui (sans déranger la faune), choisissez votre promesse de famille et débloquez votre <strong>diplôme souvenir</strong>.
+        </p>
+
+        <!-- Field observation bingo -->
+        <div class="bilan-block">
+          <h3 class="sub-heading">👀 Mini-bingo de notre balade</h3>
+          <div class="bingo-grid" id="bingoGrid">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <!-- Family pledge -->
+        <div class="bilan-block">
+          <h3 class="sub-heading">🤝 Notre promesse pour la nature</h3>
+          <div class="pledge-list" id="pledgeList" role="radiogroup" aria-label="Engagement de famille">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <!-- Personalize diploma -->
+        <div class="bilan-block">
+          <label for="familyNameInput" class="input-label">✍️ Nom de votre équipe ou famille (optionnel)</label>
+          <input type="text" id="familyNameInput" class="text-input" maxlength="34" placeholder="Ex. Famille Rochat, Léo &amp; Maya…">
+        </div>
+
+        <!-- Live Diploma Card -->
+        <div class="diploma-card" id="diplomaCard">
+          <div class="diploma-border">
+            <p class="diploma-top">🌿 RÉSERVE DE LA GRANDE CARIÇAIE • LAC DE NEUCHÂTEL</p>
+            <h3 class="diploma-title">Diplôme de Gardien·ne des Oiseaux</h3>
+            <p class="diploma-recipient" id="diplomaRecipient">Équipe Exploratrice</p>
+            <div class="diploma-rank" id="diplomaRank">🌱 Explorateur curieux</div>
+
+            <div class="diploma-metrics">
+              <div>
+                <strong id="diplomaChallenges">0 / 5</strong>
+                <span>Défis réussis</span>
+              </div>
+              <div>
+                <strong id="diplomaBingo">0 / 6</strong>
+                <span>Indices repérés</span>
+              </div>
+              <div>
+                <strong id="diplomaDate">—</strong>
+                <span>Date</span>
+              </div>
+            </div>
+
+            <p class="diploma-pledge" id="diplomaPledge">
+              « Nous protégeons les nids en restant sur les sentiers et en observant les oiseaux à distance. »
+            </p>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-accent btn-block" id="downloadDiplomaBtn">
+          📥 Télécharger mon diplôme souvenir (PNG)
+        </button>
+        <p class="tiny-hint" id="downloadHint">Image enregistrée directement dans votre téléphone — sans aucune donnée envoyée sur Internet.</p>
+      </section>
+
+      <!-- ================= FOOTER / POUR ALLER PLUS LOIN ================= -->
+      <footer class="app-footer">
+        <h3>Pour aller plus loin</h3>
+        <div class="resource-links">
+          <a href="https://www.grande-caricaie.ch" target="_blank" rel="noopener noreferrer" class="resource-link">
+            <span>🌾</span>
+            <div>
+              <strong>Association de la Grande Cariçaie</strong>
+              <small>Cartes des réserves, actualités &amp; règles de visite</small>
+            </div>
+          </a>
+          <a href="https://www.pronatura-champ-pittet.ch" target="_blank" rel="noopener noreferrer" class="resource-link">
+            <span>🏡</span>
+            <div>
+              <strong>Centre Pro Natura de Champ-Pittet</strong>
+              <small>Expositions nature, tour d'observation et sentiers famille</small>
+            </div>
+          </a>
+          <a href="https://www.vogelwarte.ch/fr/" target="_blank" rel="noopener noreferrer" class="resource-link">
+            <span>🐦</span>
+            <div>
+              <strong>Station ornithologique suisse (Sempach)</strong>
+              <small>Fiches espèces, Liste rouge et chants d'oiseaux de Suisse</small>
+            </div>
+          </a>
+        </div>
+        <p class="footer-credit">
+          Support pédagogique interactif réalisé dans le cadre du cours universitaire <em>« Conservation de la nature »</em>.<br>
+          Données ornithologiques : Station ornithologique suisse (Vogelwarte Sempach) &amp; Association de la Grande Cariçaie.
+        </p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Hidden canvas for generating crisp portrait PNG souvenir diploma -->
+  <canvas id="diplomaCanvas" width="1080" height="1440" hidden></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>

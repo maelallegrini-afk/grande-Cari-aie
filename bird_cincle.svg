@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Cincle plongeur (Cinclus cinclus)">
+  <defs>
+    <!-- Warm cream parchment background matching the naturalist watercolor plates -->
+    <radialGradient id="parchment" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FDF9EF"/>
+      <stop offset="70%" stop-color="#F7EFE0"/>
+      <stop offset="100%" stop-color="#EFE4CE"/>
+    </radialGradient>
+
+    <!-- Soft watercolor paper grain -->
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.36  0 0 0 0.045 0" in="noise" result="tintedNoise"/>
+      <feComposite in="tintedNoise" in2="SourceGraphic" operator="over"/>
+    </filter>
+
+    <!-- Water wash -->
+    <linearGradient id="streamWater" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87B8C8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#5B95AA" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3E748A" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Mossy boulder -->
+    <linearGradient id="rockGrad" x1="15%" y1="10%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#9A9689"/>
+      <stop offset="55%" stop-color="#75736A"/>
+      <stop offset="100%" stop-color="#52524C"/>
+    </linearGradient>
+    <linearGradient id="mossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7E9B56"/>
+      <stop offset="60%" stop-color="#5B783E"/>
+      <stop offset="100%" stop-color="#435A2D"/>
+    </linearGradient>
+
+    <!-- Dipper plumage gradients -->
+    <radialGradient id="headBrown" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#6B4D3C"/>
+      <stop offset="65%" stop-color="#4B3428"/>
+      <stop offset="100%" stop-color="#33221A"/>
+    </radialGradient>
+    <linearGradient id="backSlate" x1="20%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#4D423E"/>
+      <stop offset="50%" stop-color="#3B3534"/>
+      <stop offset="100%" stop-color="#292424"/>
+    </linearGradient>
+    <radialGradient id="whiteBib" cx="38%" cy="36%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F7F5EE"/>
+      <stop offset="100%" stop-color="#E2DDD2"/>
+    </radialGradient>
+    <linearGradient id="rufousBelly" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#9B4D2B"/>
+      <stop offset="55%" stop-color="#7D3B20"/>
+      <stop offset="100%" stop-color="#45271D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Parchment canvas -->
+  <rect width="600" height="600" fill="url(#parchment)"/>
+  <rect width="600" height="600" fill="transparent" filter="url(#paperGrain)"/>
+
+  <!-- Subtle distant watercolor stream & alpine moss wash -->
+  <ellipse cx="305" cy="485" rx="255" ry="72" fill="url(#streamWater)" opacity="0.55"/>
+  <path d="M55 470 Q150 448 250 468 T455 462 Q515 456 555 478 Q510 520 390 532 Q220 546 95 516 Z" fill="url(#streamWater)"/>
+  <!-- Foam & ripples -->
+  <g fill="none" stroke="#FAF8F2" stroke-linecap="round" opacity="0.78">
+    <path d="M88 486 Q130 478 168 488" stroke-width="3.2"/>
+    <path d="M118 504 Q165 498 205 508" stroke-width="2.2"/>
+    <path d="M395 494 Q445 486 496 496" stroke-width="3.2"/>
+    <path d="M428 512 Q470 505 512 513" stroke-width="2"/>
+    <path d="M225 524 Q290 518 360 526" stroke-width="2.6"/>
+  </g>
+  <g fill="none" stroke="#366275" stroke-linecap="round" opacity="0.38">
+    <path d="M75 496 Q125 490 175 498" stroke-width="1.5"/>
+    <path d="M405 476 Q462 468 522 480" stroke-width="1.6"/>
+    <path d="M195 535 Q285 528 385 537" stroke-width="1.5"/>
+  </g>
+
+  <!-- Mossy river boulder -->
+  <path d="M128 478 C126 432, 168 386, 232 372 C290 360, 366 368, 418 396 C462 420, 480 456, 466 488 C428 510, 336 518, 240 512 C180 508, 134 498, 128 478 Z"
+        fill="url(#rockGrad)" stroke="#35312C" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Rock facet shading & ink cracks -->
+  <path d="M148 476 C175 445, 222 430, 290 434 C355 438, 418 456, 456 482 C412 504, 326 512, 236 508 C184 504, 154 494, 148 476 Z"
+        fill="#4A4943" opacity="0.32"/>
+  <path d="M190 426 Q230 412 268 422 M334 416 Q372 424 405 444 M246 458 Q296 450 344 464"
+        fill="none" stroke="#35312C" stroke-width="1.3" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Lush wet moss patches on boulder -->
+  <path d="M168 416 C188 386, 232 370, 282 372 C320 374, 344 388, 332 404 C312 414, 276 402, 242 410 C212 418, 184 432, 168 416 Z"
+        fill="url(#mossGrad)" stroke="#364823" stroke-width="1.5" opacity="0.92"/>
+  <path d="M352 384 C378 382, 414 394, 434 418 C416 426, 386 420, 366 406 C352 396, 346 388, 352 384 Z"
+        fill="url(#mossGrad)" stroke="#364823" stroke-width="1.4" opacity="0.88"/>
+  <!-- Tiny moss tufts & fern sprigs -->
+  <g stroke="#3A4F25" stroke-width="1.3" fill="none" stroke-linecap="round">
+    <path d="M150 436 Q135 414 126 392 M141 420 L132 414 M136 408 L126 403 M145 426 L152 416"/>
+    <path d="M432 422 Q450 402 465 388 M444 410 L454 406 M452 400 L463 398"/>
+  </g>
+
+  <!-- Subtle shadow beneath the dipper -->
+  <ellipse cx="292" cy="382" rx="68" ry="12" fill="#2A2622" opacity="0.24"/>
+
+  <!-- === WHITE-THROATED DIPPER (Cinclus cinclus) === -->
+  <g id="dipper" transform="translate(8, 10)">
+    <!-- Legs and gripping toes -->
+    <g stroke="#2C2725" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <!-- Back leg -->
+      <path d="M306 320 L314 358 L300 370 M314 358 L316 373 M314 358 L332 369" stroke="#534D4A" stroke-width="4.5"/>
+      <path d="M306 320 L314 358 L300 370 M314 358 L316 373 M314 358 L332 369" stroke="#24201E" stroke-width="1.6"/>
+      <!-- Front leg -->
+      <path d="M276 324 L270 364 L249 374 M270 364 L268 378 M270 364 L288 373" stroke="#625C58" stroke-width="5"/>
+      <path d="M276 324 L270 364 L249 374 M270 364 L268 378 M270 364 L288 373" stroke="#24201E" stroke-width="1.7"/>
+    </g>
+
+    <!-- Short cocked tail (classic dipper posture!) -->
+    <path d="M388 264 L462 212 C469 209, 474 216, 469 224 L402 288 Z"
+          fill="#2D2827" stroke="#211C1B" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M394 274 L464 226 C468 231, 464 238, 456 244 L398 292 Z"
+          fill="#3C3533" stroke="#211C1B" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M406 258 L458 220 M408 270 L458 235" stroke="#1E1A19" stroke-width="1.1" opacity="0.65"/>
+
+    <!-- Plump body base (dark brown/slate back & rump) -->
+    <path d="M188 188 C206 144, 256 126, 298 142 C336 156, 374 196, 404 252 C412 268, 406 296, 382 314 C354 334, 304 342, 254 332 C200 320, 166 286, 166 244 C166 220, 176 204, 188 188 Z"
+          fill="url(#backSlate)" stroke="#231D1A" stroke-width="2.2" stroke-linejoin="round"/>
+
+    <!-- Warm chocolate-brown head, nape & upper mantle -->
+    <path d="M180 186 C188 144, 224 122, 266 128 C298 132, 322 152, 330 180 C306 196, 274 202, 244 196 C214 190, 192 192, 180 186 Z"
+          fill="url(#headBrown)" stroke="#261C17" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Iconic bright snow-white throat & breast bib -->
+    <path d="M178 188 C186 192, 206 192, 224 198 C246 206, 268 226, 280 256 C286 272, 280 288, 264 294 C236 304, 198 296, 178 272 C164 254, 164 216, 178 188 Z"
+          fill="url(#whiteBib)" stroke="#3B352F" stroke-width="1.7" stroke-linejoin="round"/>
+    <!-- Delicate downy feather strokes along edge of white bib -->
+    <g stroke="#B8AFA2" stroke-width="1.2" stroke-linecap="round" opacity="0.65">
+      <path d="M238 222 Q248 232 252 244"/>
+      <path d="M254 242 Q264 254 266 266"/>
+      <path d="M204 274 Q224 282 246 280"/>
+    </g>
+
+    <!-- Warm chestnut-rufous belly band right below the white bib -->
+    <path d="M186 282 C206 298, 240 302, 270 292 C288 286, 304 296, 314 316 C296 332, 256 336, 222 324 C200 316, 188 300, 186 282 Z"
+          fill="url(#rufousBelly)" stroke="#2E1B14" stroke-width="1.6" stroke-linejoin="round"/>
+
+    <!-- Layered folded wing with subtle scalloped slate/brown feather edgings -->
+    <path d="M276 198 C312 186, 356 202, 396 244 C410 258, 412 276, 398 288 C372 302, 326 298, 290 278 C268 266, 258 220, 276 198 Z"
+          fill="#3E3635" stroke="#211B1A" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Wing coverts & primaries detail -->
+    <g fill="none" stroke="#6E635E" stroke-width="1.5" stroke-linecap="round" opacity="0.72">
+      <path d="M286 218 C306 212, 326 218, 344 232"/>
+      <path d="M284 234 C308 228, 334 236, 358 252"/>
+      <path d="M290 250 C318 248, 348 256, 378 272"/>
+      <path d="M312 266 C340 268, 368 274, 394 282"/>
+    </g>
+    <g fill="none" stroke="#1E1817" stroke-width="1.3" stroke-linecap="round" opacity="0.85">
+      <path d="M300 226 L362 256"/>
+      <path d="M298 242 L380 274"/>
+      <path d="M306 258 L392 284"/>
+    </g>
+
+    <!-- Scalloped back feather hints -->
+    <g fill="none" stroke="#63534A" stroke-width="1.2" stroke-linecap="round" opacity="0.55">
+      <path d="M286 164 Q298 160 308 168"/>
+      <path d="M302 178 Q316 174 328 184"/>
+      <path d="M318 192 Q334 188 346 200"/>
+    </g>
+
+    <!-- Slender dark straight bill -->
+    <path d="M184 166 L132 174 L182 182 Z" fill="#2A2726" stroke="#181615" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M134 174 L182 175" stroke="#5A5552" stroke-width="1.1"/>
+
+    <!-- Expressive dark eye with signature white eyelid arc -->
+    <circle cx="208" cy="162" r="8.5" fill="#1B1715"/>
+    <path d="M201 156 A9 9 0 0 1 215 156" fill="none" stroke="#FAF6EC" stroke-width="2" stroke-linecap="round"/>
+    <path d="M202 169 A9 9 0 0 0 214 169" fill="none" stroke="#FAF6EC" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="205.5" cy="159.5" r="2.4" fill="#FFFFFF"/>
+    <circle cx="210.5" cy="164" r="1" fill="#D5CFC4" opacity="0.7"/>
+  </g>
+</svg>
